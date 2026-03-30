@@ -65,7 +65,7 @@ jobs:
       run: npm run test:ci
 
     - name: Upload backend coverage
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v6
       with:
         files: ./backend/coverage/lcov.info
         flags: backend
@@ -94,7 +94,7 @@ jobs:
       run: npm run test:ci
 
     - name: Upload frontend coverage
-      uses: codecov/codecov-action@v3
+      uses: codecov/codecov-action@v6
       with:
         files: ./frontend/coverage/lcov.info
         flags: frontend
